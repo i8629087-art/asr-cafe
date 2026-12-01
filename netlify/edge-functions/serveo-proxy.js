@@ -1,4 +1,4 @@
-const UPSTREAM = "https://asrcafe.serveousercontent.com";
+const UPSTREAM = "http://i862908717.temp.swtest.ru/";
 
 export default async (request) => {
   const incoming = new URL(request.url);
